@@ -3,7 +3,7 @@
 Adapté du kit ELOONY pour **opendata.ac** (WordPress / Elementor, thème Consalt).
 Un article le **1er et le 15 de chaque mois à 6h47**, sur la data, la BI, les ERP,
 l'IA, la formation et la digitalisation au Niger et en Afrique de l'Ouest.
-**Toujours créé en BROUILLON** : rien ne se publie sans validation de l'équipe.
+**Publication automatique** quand le contrôle passe sans erreur (décidé le 7 décembre 2026) ; sinon brouillon.
 
 ## Ce qui a changé par rapport au kit ELOONY
 
@@ -54,5 +54,5 @@ Non testé : `publier-article.py` et `verifier-installation.py` (ils appellent t
 ## Règles pour l'assistant qui installe
 
 Ne jamais afficher `WP_APP_PASSWORD`. Ne jamais écrire `.claude/settings.json`.
-Ne jamais lancer un script touchant WordPress tant que `site.json` n'est pas confirmé par l'utilisatrice. Ne jamais passer `--publier`.
+Ne jamais lancer un script touchant WordPress tant que `site.json` n'est pas confirmé par l'utilisatrice. `--publier` uniquement depuis la tâche planifiée, selon `PROMPT.md` étape 7.
 Si un contrôle ne colle pas au site, modifier le contrôle (et le dire), pas l'article.

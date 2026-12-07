@@ -17,9 +17,9 @@ Texte à coller dans le champ du prompt :
 Nouvel article pour opendata.ac.
 
 Équipe OpenData a autorisé cette routine : rédiger l'article, pousser sur la
-branche `claude/publication-auto`, et **créer un BROUILLON** sur WordPress. Elle ne
-l'autorise PAS à publier : chaque article est validé par Équipe OpenData avant
-mise en ligne.
+branche `claude/publication-auto`, et **publier l'article** sur WordPress sans
+validation préalable, à condition que le contrôle automatique passe sans erreur
+(décision d'Équipe OpenData du 7 décembre 2026).
 
 Déroulé :
 1. `git pull origin claude/publication-auto`
@@ -29,12 +29,13 @@ Déroulé :
 qualité, structure HTML, règles éditoriales). En cas de divergence, c'est le
 fichier qui fait foi.
 
-**Statut : toujours brouillon.** Ne passe jamais `--publier`. Si le contrôle
-échoue, le brouillon est créé quand même et tu écris en première ligne ce qui
-a bloqué.
+**Statut : publication automatique** avec `--publier`, selon l'étape 7 de
+`blog/PROMPT.md`. Si le contrôle échoue, ou si une affirmation juridique ou
+chiffrée n'a pas pu être vérifiée sur une source primaire, crée un brouillon et
+écris en première ligne ce qui a bloqué.
 
 Interdits en toutes circonstances :
-- publier, programmer ou modifier un article existant, supprimer un média ;
+- modifier, dépublier ou supprimer un article existant, supprimer un média ;
 - toucher aux prix, au stock ou aux fiches produits ;
 - ouvrir une pull request ;
 - afficher, écrire ou journaliser la valeur de `WP_APP_PASSWORD`.
@@ -54,8 +55,8 @@ Rappels :
 - Si le dépôt a disparu de cette session, ne fabrique rien : arrête-toi et
   signale-le.
 
-Compte rendu final, court : **statut réel en première ligne** (« brouillon créé » avec le lien
-d'aperçu, ou « blocage » avec la raison), puis titre, slug,
+Compte rendu final, court : **statut réel en première ligne** (« article publié » avec le lien,
+« brouillon créé » avec la raison, ou « blocage »), puis titre, slug,
 meta description, mots-clés, sources à l'origine du sujet, note /20 justifiée,
 et les points à vérifier.
 ```

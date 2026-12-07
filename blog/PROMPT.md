@@ -282,15 +282,16 @@ filtré du HTML sans rien signaler — un compte sans la capacité
 3. Vérifie que la meta SEO a été enregistrée ; sinon, indique-la dans le compte
    rendu pour une saisie manuelle.
 
-4. **Statut : toujours brouillon.** Équipe OpenData valide chaque article avant
-   mise en ligne : `publier-article.py` crée un brouillon, jamais une
-   publication. Tu ne passes **jamais** `--publier` et tu ne changes jamais le
-   statut toi-même, même si le contrôle passe avec zéro erreur.
+4. **Statut : publication automatique** (décision d'Équipe OpenData du
+   7 décembre 2026). Passe `--publier` : le script ne publie que si
+   `controler-article.py` termine avec **zéro erreur**, sinon il crée un
+   brouillon de lui-même. Tu ne changes jamais le statut par un autre moyen.
 
-   `controler-article.py` reste la barrière objective : zéro erreur est
-   nécessaire pour proposer l'article à la validation. Au moins une erreur → le
-   brouillon est quand même créé pour relecture, mais tu l'écris en première
-   ligne du compte rendu avec ce qui a bloqué.
+   Crée un **brouillon** (sans `--publier`) dans deux cas, et explique pourquoi
+   en première ligne du compte rendu :
+   - le contrôle signale au moins une erreur ;
+   - une affirmation juridique, fiscale ou chiffrée n'a pu être vérifiée que sur
+     une source secondaire, ou la note de l'étape 5 est inférieure à 17/20.
 
    **La note de l'étape 5 est une information, jamais un laissez-passer.** Ne
    révise jamais une note déjà enregistrée à la hausse sans un commit distinct
@@ -339,9 +340,9 @@ chaque passage, sans attendre qu'on te le demande :
 Les deux, pas l'un ou l'autre. Le fichier sert d'archive, le bloc recopié sert à
 l'envoi immédiat.
 
-Le lien de l'article est son permalien `https://opendata.ac/<slug>`. L'article est toujours créé en brouillon : écris en haut du fichier « à envoyer
-seulement après publication de l'article par Équipe OpenData ». Le lien ne sera
-actif qu'à ce moment-là.
+Le lien de l'article est son permalien `https://opendata.ac/<slug>`. Si l'article est publié, le lien est actif tout de suite. S'il est resté en
+brouillon, écris en haut du fichier « à envoyer seulement après publication de
+l'article par Équipe OpenData ».
 
 ## ÉTAPE 8 — LIVRER ET SUIVRE
 
@@ -350,7 +351,7 @@ actif qu'à ce moment-là.
 - Ajoute une ligne à `suivi-articles.md` : date | slug | sujet | note /20 |
   id WordPress | statut.
 - Commite et pousse sur `claude/publication-auto`. **N'ouvre pas de pull request.**
-- **Indique le statut réel en tête de compte rendu** : « brouillon créé » avec
-  le lien d'aperçu, prêt pour ta validation.
+- **Indique le statut réel en tête de compte rendu** : « article publié » avec
+  son lien, ou « brouillon créé » avec le lien d'aperçu et la raison.
 - Compte rendu final, court : titre, slug, meta description, mots-clés, sources
   à l'origine du sujet, note /20 justifiée, et les points à vérifier.
