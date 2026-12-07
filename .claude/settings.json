@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 -I blog/publier-article.py:*)",
+      "Bash(python3 -I blog/controler-article.py:*)",
+      "Bash(python3 -I blog/generer-image.py:*)",
+      "Bash(python3 -I blog/search-console.py:*)"
+    ]
+  }
+}
