@@ -1,0 +1,122 @@
+{
+  "_lisez_moi": "Seul fichier à remplir. Tous les scripts et la consigne en dérivent. Après modification : python3 -I initialiser.py",
+  "site": {
+    "nom": "OpenData",
+    "domaine": "opendata.ac",
+    "langue": "fr-FR",
+    "thematique": "la data, la Business Intelligence, les ERP (Odoo), l'intelligence artificielle, le cloud et la cybersécurité, la formation et la digitalisation des organisations (dont les écoles) au Niger et en Afrique de l'Ouest",
+    "audience": "dirigeants, DAF, DSI, responsables RH et directeurs d'écoles privées au Niger et en Afrique de l'Ouest francophone, qui veulent mieux piloter leur organisation avec leurs données"
+  },
+  "auteur": {
+    "nom": "Équipe OpenData",
+    "fonction": "OPENDATA SARL, Niamey",
+    "url_profil": "https://opendata.ac/a-propos/",
+    "autres_profils": [],
+    "expertises": [
+      "data engineering",
+      "Business Intelligence (Power BI, Tableau)",
+      "ERP Odoo",
+      "intelligence artificielle",
+      "formation data",
+      "logiciel de vie scolaire Eduka"
+    ]
+  },
+  "produits": [
+    {
+      "nom": "Services OpenData (data, BI, IA, ERP, cloud)",
+      "url": "https://opendata.ac/services/",
+      "titre_cta": "Un projet data ou ERP ?",
+      "arguments": [
+        "Experts de la diaspora nigérienne",
+        "Équipe présente à Niamey",
+        "Réponse sous 48 heures"
+      ],
+      "bouton": "Découvrir nos services"
+    },
+    {
+      "nom": "Formations OpenData",
+      "url": "https://opendata.ac/services/#formations",
+      "titre_cta": "Formez vos équipes",
+      "arguments": [
+        "Excel, SQL, Python, Power BI, IA",
+        "En présentiel à Niamey ou à distance",
+        "Sur vos propres fichiers"
+      ],
+      "bouton": "Voir les formations"
+    },
+    {
+      "nom": "Eduka, logiciel de vie scolaire",
+      "url": "https://opendata.ac/eduka/",
+      "titre_cta": "Digitalisez votre école avec Eduka",
+      "arguments": [
+        "Notes, absences, bulletins",
+        "Application Android et iPhone",
+        "Conçu au Niger"
+      ],
+      "bouton": "Demander une démonstration"
+    }
+  ],
+  "couleurs": {
+    "fond_sombre": "#00294B",
+    "fond_sombre_clair": "#06406f",
+    "accent": "#FF9800",
+    "accent_fonce": "#b36a00",
+    "accent_pale": "#F3F7FB",
+    "accent_pale_2": "#fff7ea"
+  },
+  "couverture": {
+    "largeur": 1020,
+    "hauteur": 740,
+    "marque": "OPENDATA"
+  },
+  "article": {
+    "mots_min": 1200,
+    "mots_max": 1800,
+    "section_max": 230,
+    "mot_cle_min": 3,
+    "mot_cle_max": 6,
+    "liens_internes_min": 2,
+    "liens_internes_max": 5,
+    "faq_min": 4,
+    "faq_max": 6,
+    "classe_conteneur": "ac"
+  },
+  "contraintes": {
+    "expressions_interdites": [
+      "leader",
+      "n°1",
+      "numéro 1",
+      "garanti",
+      "garantie de résultat",
+      "100 %",
+      "sans aucun risque",
+      "révolutionnaire",
+      "nos clients ont économisé",
+      "partenaire officiel",
+      "certifié Microsoft",
+      "Gold Partner",
+      "agréé"
+    ],
+    "mentions_obligatoires": [],
+    "concurrents": [],
+    "regle_autorite_metier": "Aucune promesse chiffrée de gain, de ROI ou de délai. Aucune certification ou partenariat éditeur (Microsoft, Odoo, Tableau) n'est revendiqué sans preuve dans faits-produits.md. Les textes de loi (OHADA, loi nigérienne 2017-28 sur les données personnelles, fiscalité) sont cités avec leur référence et renvoient à un professionnel pour l'application à un cas précis."
+  },
+  "newsletter": {
+    "ouverture": "Bonjour,",
+    "signature": "L'équipe OpenData",
+    "disclaimer": ""
+  },
+  "depot": {
+    "nom": "Opendatane/opendata-blog",
+    "branche": "claude/publication-auto",
+    "dossier": "blog"
+  },
+  "wordpress": {
+    "categorie_defaut": 1
+  },
+  "planification": {
+    "fuseau": "Europe/Paris",
+    "heure": "6h47",
+    "cron": "47 6 1,15 * *"
+  }
+}

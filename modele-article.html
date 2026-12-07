@@ -1,0 +1,332 @@
+<!--
+  MODELE DE REFERENCE - gabarit de style des articles
+  ===================================================
+  Ce fichier n'est PAS un article : c'est le gabarit. Il est la SOURCE a jetons ;
+  initialiser.py en produit modele-article.html avec tes valeurs. N'edite que ce
+  fichier-ci, jamais le genere.
+
+  A REMPLACER PAR LE TIEN. La bonne methode n'est pas d'utiliser ce gabarit tel
+  quel, c'est de prendre le plus bel article deja publie sur TON site, d'en
+  extraire le bloc de style et le sprite d'icones, et de les coller ici. Le
+  rendu colle alors exactement a ton theme. Le gabarit livre ici n'est qu'un
+  point de depart fonctionnel, aux couleurs de site.json.
+
+  Ordre du HTML livre a WordPress :
+    1. les deux blocs JSON-LD (Article, FAQPage)
+    2. le bloc de style ci-dessous, a l'identique
+    3. le sprite d'icones, a l'identique (retire seulement les symboles non utilises)
+    4. le conteneur d'article
+
+  Conventions de structure, verifiees par controler-article.py : TL;DR, sommaire,
+  H2 a icone, encadres, verdict, FAQ en accordeon, tableaux enveloppes, CTA,
+  sources, disclaimer. Les libelles exacts des classes sont dans
+  PROMPT.md, etape 4.
+
+  PIEGE A CONNAITRE : ne mets jamais d'exemple de balise dans ce commentaire.
+  Une extraction naive du bloc de style attraperait le commentaire au lieu du
+  vrai bloc - c'est arrive, et cela a produit six erreurs de controle d'un coup.
+  Supprime les commentaires HTML avant toute extraction.
+
+  Aucun logo, aucun emoji, aucune image externe : uniquement le sprite.
+-->
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "TITRE DE L'ARTICLE (≤ 60 caractères)",
+  "description": "META DESCRIPTION (≤ 155 caractères)",
+  "author": {
+    "@type": "Person",
+    "name": "Équipe OpenData",
+    "jobTitle": "OPENDATA SARL, Niamey",
+    "url": "https://opendata.ac/a-propos/",
+    "sameAs": [""],
+    "worksFor": { "@type": "Organization", "name": "OpenData", "url": "https://opendata.ac" },
+    "knowsAbout": ["data engineering", "Business Intelligence (Power BI, Tableau)", "ERP Odoo", "intelligence artificielle", "formation data", "logiciel de vie scolaire Eduka"]
+  },
+  "publisher": { "@type": "Organization", "name": "OpenData", "url": "https://opendata.ac" },
+  "datePublished": "AAAA-MM-JJ",
+  "dateModified": "AAAA-MM-JJ",
+  "inLanguage": "fr-FR",
+  "isAccessibleForFree": true,
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://opendata.ac/<slug>" },
+  "about": [
+    { "@type": "Thing", "name": "<sujet central>", "description": "<une phrase>" }
+  ],
+  "mentions": [
+    { "@type": "Thing", "name": "<concept secondaire>", "description": "<une phrase>" }
+  ]
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Question 1, mot pour mot identique à la FAQ visible ?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Réponse autonome, chiffrée quand c'est possible." }
+    }
+  ]
+}
+</script>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700;800;900&display=swap');
+.ac{--navy:#00294B;--gold:#FF9800;--gold-dk:#b36a00;--gold-bg:#F3F7FB;--gold-b:rgba(179,106,0,.32);--off:#F9FAFB;--ink:#00294B;--ink2:#3D4F63;--muted:#7A8A9B;--border:#E5E7EB;--sh:0 4px 20px rgba(0,41,75,.08);--r:10px;--rl:16px;--ok:#059669;--ok-bg:#ECFDF5;--ok-b:#A7F3D0;--warn:#B45309;--warn-bg:#FEF3C7;--warn-b:#FDE68A;--no:#DC2626;--no-bg:#FEE2E2;--no-b:#FECACA}
+.ac{font-family:'DM Sans',system-ui,sans-serif;color:var(--ink);line-height:1.6;max-width:860px;margin:0 auto}
+.ac h2{font-size:clamp(21px,3vw,26px);font-weight:800;color:var(--navy);margin:2.5rem 0 1rem;line-height:1.25}
+.ac h2.with-ico{display:flex;align-items:center;gap:10px}
+.ac h2.with-ico>svg{width:24px;height:24px;color:var(--gold-dk);flex-shrink:0}
+.ac h3{font-size:1.15rem;font-weight:700;color:var(--navy);margin:1.8rem 0 .75rem}
+.ac p{font-size:15.5px;line-height:1.85;color:var(--ink2);margin-bottom:1.1rem}
+.ac ul,.ac ol{margin:0 0 1.4rem 1.6rem;color:var(--ink2);line-height:1.85}
+.ac li{margin-bottom:.5rem}
+.ac a{color:var(--gold-dk);text-decoration:underline;text-underline-offset:3px}
+.ac strong{color:var(--ink);font-weight:700}
+.ac em{font-style:italic}
+.ac blockquote{border-left:3px solid var(--gold-dk);background:var(--gold-bg);padding:14px 20px;border-radius:0 var(--r) var(--r) 0;margin:1.4rem 0;font-size:14.5px;color:var(--ink2);line-height:1.75;font-style:italic}
+.toc{background:var(--off);border:1px solid var(--border);border-radius:var(--rl);padding:22px 26px;margin:0 0 2.5rem}
+.toc-head{font-size:14px;font-weight:800;color:var(--navy);margin-bottom:12px;display:flex;align-items:center;gap:8px}
+.toc-head svg{width:17px;height:17px;color:var(--gold-dk);flex-shrink:0}
+.toc ol{padding-left:18px;margin:0;columns:2;column-gap:30px}
+.toc li{margin-bottom:6px}
+.toc a{color:var(--ink2);text-decoration:none;font-size:13px;font-weight:500}
+.toc a:hover{color:var(--gold-dk)}
+.tldr{background:linear-gradient(135deg,#F3F7FB,#fff7ea);border:1px solid var(--gold-b);border-top:3px solid var(--gold-dk);border-radius:var(--rl);padding:22px 26px;margin:0 0 2rem}
+.tldr-head{font-size:13px;font-weight:800;color:var(--navy);text-transform:uppercase;letter-spacing:.06em;margin-bottom:12px;display:flex;align-items:center;gap:8px}
+.tldr-head svg{width:17px;height:17px;color:var(--gold-dk)}
+.tldr ul{margin:0;padding-left:18px}
+.tldr li{font-size:14.5px;color:var(--ink2);margin-bottom:7px;line-height:1.6}
+.tldr strong{color:var(--navy)}
+.callout{border-radius:var(--r);padding:16px 20px;margin:1.4rem 0;font-size:14.5px;line-height:1.75;color:var(--ink2)}
+.callout.warn{background:#FEF3C7;border:1px solid #FDE68A;border-left:4px solid #b45309}
+.callout.info{background:#EFF6FF;border:1px solid #BFDBFE;border-left:4px solid #3b82f6}
+.callout.gold{background:var(--gold-bg);border:1px solid var(--gold-b);border-left:4px solid var(--gold-dk)}
+.verdict{background:var(--navy);border-radius:var(--rl);padding:24px 28px;margin:2rem 0;border-top:3px solid var(--gold-dk)}
+.verdict-head{color:var(--gold);font-weight:800;font-size:16px;margin-bottom:10px;display:flex;align-items:center;gap:8px}
+.verdict-head svg{width:20px;height:20px;flex-shrink:0}
+.verdict p{color:rgba(255,255,255,.85);margin:0;font-size:15px;line-height:1.8}
+.tw{overflow-x:auto;margin:1.4rem 0;border-radius:var(--r);border:1px solid var(--border);box-shadow:var(--sh);border-top:3px solid var(--gold-dk)}
+.tw table{width:100%;border-collapse:collapse;font-size:13.5px}
+.tw th{background:linear-gradient(180deg,#06406f,#00294B);color:#FF9800;padding:12px 15px;text-align:left;font-weight:700;font-size:12px;text-transform:uppercase;letter-spacing:.5px;border-bottom:2px solid var(--gold-dk)}
+.tw td{padding:10px 15px;border-bottom:1px solid var(--border);color:var(--ink2);vertical-align:top}
+.tw tr:last-child td{border-bottom:none}
+.tw tr:nth-child(even){background:#F3F7FB}
+.tw td.hl{background:rgba(255,152,0,.14);font-weight:700;color:var(--navy)}
+.bok{display:inline-flex;align-items:center;gap:3px;background:#DCFCE7;color:#166534;padding:2px 8px;border-radius:20px;font-size:11.5px;font-weight:700;white-space:nowrap}
+.bno{display:inline-flex;align-items:center;gap:3px;background:#FEE2E2;color:#991B1B;padding:2px 8px;border-radius:20px;font-size:11.5px;font-weight:700;white-space:nowrap}
+.bwn{display:inline-flex;align-items:center;gap:3px;background:#FEF9C3;color:#854D0E;padding:2px 8px;border-radius:20px;font-size:11.5px;font-weight:700;white-space:nowrap}
+.pos{display:flex;gap:16px;margin:1.2rem 0;padding:18px 20px;background:var(--off);border:1px solid var(--border);border-radius:var(--rl);border-left:4px solid var(--gold-dk)}
+.pos-num{width:36px;height:36px;border-radius:9px;background:var(--navy);color:var(--gold);font-weight:900;font-size:14px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.pos-body h4{font-size:15px;font-weight:800;color:var(--navy);margin-bottom:4px}
+.pos-body p{font-size:14px;color:var(--ink2);margin:0;line-height:1.7}
+.cta-vis{background:linear-gradient(135deg,#00294B,#06406f);border-radius:var(--rl);overflow:hidden;display:flex;align-items:stretch;margin:2.4rem 0;box-shadow:0 8px 30px rgba(0,41,75,.18)}
+.cta-vis-img{width:210px;flex-shrink:0;background:#00294B}
+.cta-vis-img img{width:100%;height:100%;object-fit:cover;object-position:top center;display:block}
+.cta-vis-text{flex:1;padding:36px 32px;display:flex;flex-direction:column;justify-content:center}
+.cta-vis-text h3{color:#fff;font-size:21px;font-weight:800;margin-bottom:8px}
+.cta-vis-text p{color:rgba(255,255,255,.7);font-size:14.5px;margin-bottom:16px;line-height:1.7}
+.cta-feats{display:flex;flex-direction:column;gap:7px;margin-bottom:20px}
+.cta-feat{display:flex;align-items:center;gap:9px;font-size:13.5px;color:rgba(255,255,255,.85)}
+.cta-feat svg{width:15px;height:15px;color:var(--gold);flex-shrink:0}
+.btn-gold{display:inline-flex;align-items:center;gap:8px;background:#b36a00;color:#fff;padding:13px 26px;border-radius:10px;font-weight:900;font-size:15px;text-decoration:none;letter-spacing:.03em;border:1px solid #b36a00;text-shadow:0 1px 3px rgba(0,0,0,.5)}
+.btn-gold svg{width:17px;height:17px;flex-shrink:0}
+.btn-mc{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.1);color:var(--gold);padding:12px 24px;border-radius:10px;font-weight:800;font-size:14.5px;text-decoration:none;border:1.5px solid rgba(255,152,0,.4)}
+.btn-mc svg{width:16px;height:16px;flex-shrink:0}
+.cta-btns{display:flex;gap:10px;flex-wrap:wrap}
+.cta-mc{background:linear-gradient(135deg,#2E1065,#1D0F5C);border-radius:var(--rl);padding:36px;text-align:center;margin:2.4rem 0;border:1px solid rgba(139,92,246,.25)}
+.cta-mc .mc-badge{display:inline-flex;align-items:center;gap:6px;background:rgba(255,152,0,.15);border:1px solid rgba(255,152,0,.3);color:var(--gold);font-size:11.5px;font-weight:700;padding:4px 12px;border-radius:20px;margin-bottom:12px;text-transform:uppercase;letter-spacing:.06em}
+.cta-mc .mc-badge svg{width:13px;height:13px}
+.cta-mc h3{color:#fff;font-size:20px;font-weight:800;margin-bottom:8px}
+.cta-mc p{color:rgba(255,255,255,.7);font-size:14.5px;margin-bottom:20px}
+.btn-mc-full{display:inline-flex;align-items:center;gap:8px;background:#b36a00;color:#fff;padding:13px 26px;border-radius:10px;font-weight:900;font-size:15px;text-decoration:none;border:1px solid #b36a00;text-shadow:0 1px 3px rgba(0,0,0,.5)}
+.btn-mc-full svg{width:17px;height:17px;flex-shrink:0}
+.faq{margin:1.4rem 0}
+.faq details{border:1px solid var(--border);border-radius:var(--r);margin-bottom:7px;overflow:hidden}
+.faq summary{padding:14px 18px;font-weight:700;font-size:14.5px;cursor:pointer;background:var(--off);color:var(--ink);list-style:none;display:flex;align-items:center;gap:10px}
+.faq summary svg.si{width:17px;height:17px;color:var(--gold-dk);flex-shrink:0}
+.faq summary svg.arr{width:15px;height:15px;color:var(--muted);margin-left:auto;flex-shrink:0;transition:transform .2s}
+.faq details[open] summary svg.arr{transform:rotate(180deg)}
+.faq details div{padding:12px 18px 16px;font-size:14px;line-height:1.75;color:var(--ink2);border-top:1px solid var(--border)}
+.sources{background:var(--off);border:1px solid var(--border);border-radius:var(--r);padding:18px 22px;margin-top:2rem}
+.sources h4{font-size:13.5px;font-weight:700;color:var(--navy);margin-bottom:10px;display:flex;align-items:center;gap:7px}
+.sources h4 svg{width:16px;height:16px;color:var(--gold-dk)}
+.sources ul{margin:0;padding-left:16px}
+.sources li{font-size:12.5px;color:var(--muted);margin-bottom:4px;line-height:1.6}
+.disclaimer{background:var(--gold-bg);border:1px solid var(--gold-b);border-radius:var(--r);padding:16px 20px;margin-top:1.5rem;font-size:12.5px;line-height:1.7;color:var(--ink2)}
+.disclaimer strong{color:var(--navy)}
+@media(max-width:640px){.toc ol{columns:1}.cta-vis{flex-direction:column}.cta-vis-img{width:100%;height:auto;order:-1}.cta-vis-img img{height:auto;max-height:none;object-fit:contain}.cta-vis-text{padding:24px 18px}.cta-mc{padding:24px 18px}.cta-btns{flex-direction:column}}
+
+/* WordPress/mobile safety */
+.ac{width:100%;max-width:860px;box-sizing:border-box}
+.ac *{box-sizing:border-box}
+.ac img{max-width:100%;height:auto}
+.ac .tw{-webkit-overflow-scrolling:touch}
+@media(max-width:640px){
+  .ac{max-width:100%;padding-left:16px;padding-right:16px}
+  .ac h2{font-size:clamp(20px,6.2vw,24px);line-height:1.25}
+  .ac h3{font-size:1.05rem}
+  .ac p,.ac li{overflow-wrap:break-word;word-break:normal}
+  .ac .pos{gap:12px;padding:16px}
+  .ac .pos-num{width:32px;height:32px}
+  .ac .tw table{min-width:620px}
+  .ac .cta-vis-text{padding:22px 18px}
+  .ac .cta-vis-text h3{font-size:19px}
+  .ac .btn-gold,.ac .btn-mc,.ac .btn-mc-full{
+    width:100%;max-width:100%;justify-content:center;text-align:center;
+    white-space:normal;padding:12px 16px
+  }
+  .ac .faq summary{font-size:14px}
+}
+/* ── Complement local : correctifs de specificite et mise en page ───────── */
+/* Ce bloc corrige un conflit ou le selecteur de lien du theme l'emportait sur  */
+/* le bouton de CTA, rendant son texte illisible. Il ajoute aussi .article-cover */
+/* et .lead. Recopie-le avec le reste, sans le modifier.                        */
+/* `.ac a` (0,1,1) l'emporte sur `.btn-gold` (0,1,0) : le texte du bouton
+   héritait de la couleur or et du soulignement des liens, et devenait
+   illisible sur le fond doré. On remonte la spécificité, sans !important. */
+.ac a.btn-gold,.ac a.btn-mc,.ac a.btn-mc-full{color:#fff;text-decoration:none}
+.ac a.btn-gold:hover,.ac a.btn-mc:hover,.ac a.btn-mc-full:hover{color:#fff;text-decoration:none;filter:brightness(1.08)}
+
+/* Image de couverture en ouverture d'article */
+.ac .article-cover{display:block;width:100%;height:auto;max-height:420px;object-fit:cover;border-radius:var(--rl,16px);margin:0 0 2rem;box-shadow:var(--sh)}
+
+/* Chapô : première phrase plus aérée que le corps de texte */
+.ac p.lead{font-size:17.5px;line-height:1.8;color:var(--ink2);margin-bottom:1.6rem}
+
+/* Respiration autour des titres et des blocs */
+.ac h2{margin-top:3rem}
+.ac .tw,.ac .callout,.ac .verdict,.ac .cta-vis{margin-top:2rem;margin-bottom:2rem}
+
+@media(max-width:640px){
+  .ac .article-cover{border-radius:12px;margin-bottom:1.4rem;max-height:none}
+  .ac p.lead{font-size:16.5px}
+  .ac h2{margin-top:2.4rem}
+}
+
+/* Signature et dates, visibles pour le lecteur comme pour les moteurs */
+.ac p.byline{font-size:13px;color:var(--muted);margin:-.6rem 0 1.6rem;padding-bottom:1rem;border-bottom:1px solid var(--border)}
+.ac p.byline strong{color:var(--navy)}
+
+</style>
+
+<div class="ac">
+
+<svg style="display:none" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="i-list" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/></symbol>
+  <symbol id="i-bolt" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></symbol>
+  <symbol id="i-help" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></symbol>
+  <symbol id="i-scale" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="3" x2="12" y2="21"/><path d="M3 6l9-3 9 3"/><path d="M3 18c0 1.7 2 3 4.5 3S12 19.7 12 18c0-1.7-2-3-4.5-3S3 16.3 3 18z"/><path d="M12 18c0 1.7 2 3 4.5 3s4.5-1.3 4.5-3c0-1.7-2-3-4.5-3S12 16.3 12 18z"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></symbol>
+  <symbol id="i-coin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><path d="M12 6v12M9.5 9.5h4a1.5 1.5 0 0 1 0 3h-3a1.5 1.5 0 0 0 0 3h4.5"/></symbol>
+  <symbol id="i-btc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M9 8h4.5a2 2 0 0 1 0 4H9zm0 4h5a2 2 0 0 1 0 4H9zm1-7v2m0 10v2m3-14v2m0 10v2"/></symbol>
+  <symbol id="i-warn" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></symbol>
+  <symbol id="i-chart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></symbol>
+  <symbol id="i-swap" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="17 1 21 5 17 9"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><polyline points="7 23 3 19 7 15"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></symbol>
+  <symbol id="i-hand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 11V6a2 2 0 0 0-2-2 2 2 0 0 0-2 2"/><path d="M14 10V4a2 2 0 0 0-2-2 2 2 0 0 0-2 2v2"/><path d="M10 10.5V6a2 2 0 0 0-2-2 2 2 0 0 0-2 2v8"/><path d="M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15"/></symbol>
+  <symbol id="i-flag" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" y1="22" x2="4" y2="15"/></symbol>
+  <symbol id="i-rocket" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/><path d="m3.5 11.5 9.59-9.98a2 2 0 0 1 2.95.06l6.38 6.38a2 2 0 0 1 .07 2.94l-9.97 9.59a17.5 17.5 0 0 1-11-.06l-.55-5.44a17.5 17.5 0 0 1 3.53-3.49z"/></symbol>
+  <symbol id="i-school" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></symbol>
+  <symbol id="i-spark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.5 4.5L18 9l-4.5 1.5L12 15l-1.5-4.5L6 9l4.5-1.5z"/></symbol>
+  <symbol id="i-arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></symbol>
+  <symbol id="i-books" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></symbol>
+</svg>
+
+  <img class="article-cover" src="URL_RENVOYEE_PAR_POST_MEDIA.webp" alt="<Titre de l'article>" width="1020" height="740" loading="eager" decoding="async"/>
+
+  <p class="byline">Par <strong>Équipe OpenData</strong>, OPENDATA SARL, Niamey &nbsp;·&nbsp; Publié le <date> &nbsp;·&nbsp; Mis à jour le <date></p>
+
+  <div class="tldr">
+    <div class="tldr-head"><svg><use href="#i-bolt"/></svg> L'essentiel en 30 secondes</div>
+    <ul>
+      <li><strong>Point 1 :</strong> une phrase autonome, chiffre intégré dans la phrase.</li>
+      <li><strong>Point 2 :</strong> …</li>
+      <li><strong>Point 3 :</strong> …</li>
+      <li><strong>Point 4 :</strong> …</li>
+      <li><strong>Point 5 :</strong> …</li>
+    </ul>
+  </div>
+
+  <div class="toc">
+    <div class="toc-head"><svg><use href="#i-list"/></svg> Sommaire</div>
+    <ol>
+      <li><a href="#s1">Titre du H2 n°1</a></li>
+      <li><a href="#s2">Titre du H2 n°2</a></li>
+    </ol>
+  </div>
+
+  <p class="lead">Introduction. Le mot-clé principal apparaît ici, dès les premières lignes.</p>
+
+  <h2 id="s1" class="with-ico"><svg><use href="#i-help"/></svg>Titre du H2 n°1</h2>
+  <p>Première phrase qui répond seule et entièrement à la question du H2.</p>
+
+  <h3>Sous-titre</h3>
+  <p>Jamais plus de 300 mots sans sous-titre.</p>
+
+  <div class="callout">
+    <strong>Exemple d'encadre.</strong> Le texte commence directement par un intitule en gras, sans div interne. Remplace ce contenu : il vient du site d'origine et n'a aucun sens pour le tien. Exemple conserve pour la forme seulement, dont un
+    classement NON CONFORME ; l'éthique peut rendre une entreprise non conforme malgré des ratios conformes.
+  </div>
+
+  <div class="callout warn">
+    <strong>Attention aux raccourcis.</strong> Encadré d'avertissement, pour nuancer une idée répandue.
+  </div>
+
+  <h2 id="s2" class="with-ico"><svg><use href="#i-scale"/></svg>Titre du H2 n°2</h2>
+  <p>Réponse autonome en ouverture.</p>
+
+  <div class="tw">
+    <table>
+      <thead><tr><th>Critère</th><th>Option A</th><th>Option B</th></tr></thead>
+      <tbody>
+        <tr><td>Ligne 1</td><td>Valeur</td><td>Valeur</td></tr>
+        <tr><td>Ligne 2</td><td>Valeur</td><td>Valeur</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="cta-vis">
+    <div class="cta-vis-text">
+      <h3>Vérifiez la conformité de vos actions gratuitement</h3>
+      <div class="cta-feats">
+        <div class="cta-feat"><svg><use href="#i-shield"/></svg> Screening conforme AAOIFI</div>
+        <div class="cta-feat"><svg><use href="#i-chart"/></svg> 6 000+ actions et ETF vérifiés</div>
+        <div class="cta-feat"><svg><use href="#i-flag"/></svg> En français, gratuit</div>
+      </div>
+      <div class="cta-btns">
+        <a class="btn-gold" href="https://app.opendata.ac" target="_blank" rel="noopener">Ouvrir le screener</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="verdict">
+    <div class="verdict-head"><svg><use href="#i-flag"/></svg> Le mot de la fin</div>
+    <p>Synthèse tranchée, hypothèses rappelées, sans fatwa ni promesse de rendement.</p>
+  </div>
+
+  <h2 id="faq" class="with-ico"><svg><use href="#i-help"/></svg>Questions fréquentes</h2>
+  <div class="faq">
+    <details>
+      <summary><svg class="si"><use href="#i-scale"/></svg> Question 1, mot pour mot identique à la FAQ visible ?<svg class="arr"><use href="#i-arr"/></svg></summary>
+      <div>Réponse autonome, chiffrée quand c'est possible.</div>
+    </details>
+  </div>
+
+  <h2 id="conclusion" class="with-ico"><svg><use href="#i-rocket"/></svg>Conclusion</h2>
+  <p>Conclusion et prochaine étape concrète pour le lecteur.</p>
+
+  <div class="sources">
+    <h4><svg><use href="#i-books"/></svg>Sources</h4>
+    <ul>
+      <li><a href="https://exemple.org" target="_blank" rel="noopener">Nom de la source</a> — consultée le JJ/MM/AAAA.</li>
+    </ul>
+  </div>
+
+  <p class="disclaimer">Cet article est une analyse informative : il ne constitue ni une fatwa, ni un conseil en investissement. Investir comporte un risque de perte en capital et les performances passées ne préjugent pas des performances futures.</p>
+
+</div>
