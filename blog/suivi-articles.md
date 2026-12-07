@@ -9,7 +9,7 @@ tableau ne doit être refait, ni sous forme de quasi-doublon.
 | 2026-12-07 | deployer-erp-odoo-afrique-ouest | Déployer un ERP Odoo en Afrique de l'Ouest en 6 étapes | n/a | 16185 | publié |
 | 2026-12-07 | digitaliser-ecole-privee-niger | Digitaliser une école privée au Niger | n/a | 16187 | publié |
 | 2026-12-07 | former-equipes-data-competences | Former ses équipes à la data : compétences prioritaires | n/a | 16189 | publié |
-| 2026-12-07 | protection-donnees-personnelles-niger | Protection des données personnelles au Niger : loi 2022-59 et HAPDP | 18/20 | 16206 | brouillon |
+| 2026-12-07 | protection-donnees-personnelles-niger | Protection des données personnelles au Niger : loi 2022-59 et HAPDP | 18/20 | 16206 | publié |
 
 ## Sujets volontairement écartés
 

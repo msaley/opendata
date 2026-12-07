@@ -1,4 +1,3 @@
-> **À envoyer seulement après publication de l'article par Équipe OpenData.** Le lien ne sera actif qu'à ce moment-là.
 
 # Newsletter : Données personnelles au Niger
 
