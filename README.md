@@ -30,7 +30,7 @@ l'IA, la formation et la digitalisation au Niger et en Afrique de l'Ouest.
 ## À confirmer avant de lancer
 
 1. **Auteur** : « Équipe OpenData » (nom affiché sur le site). Page profil = `/a-propos/`.
-2. **Dépôt Git** : `Opendatane/opendata-blog` dans `site.json` : à créer sur GitHub (privé).
+2. **Dépôt Git** : `msaley/opendata` dans `site.json` : créé (privé).
 3. **Cadence** : 1er et 15 du mois, 6h47 (`planification.cron`).
 4. **Catégories WordPress** existantes : Business Intelligence, ERP, Digitalisation, Formation.
 5. **Plugin SEO** : le site a All in One SEO, pas Yoast ; la meta description passe par l'extrait.

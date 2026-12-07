@@ -4,7 +4,7 @@ Cette consigne est exécutée automatiquement toutes les deux semaines (le 1er e
 (Europe/Paris). Personne ne surveille l'exécution : **ne pose aucune question**,
 prends des décisions raisonnables et indique-les dans le compte rendu final.
 
-Tous les chemins sont relatifs à `blog/` dans le dépôt `Opendatane/opendata-blog`,
+Tous les chemins sont relatifs à `blog/` dans le dépôt `msaley/opendata`,
 branche `claude/publication-auto`.
 
 ---
