@@ -1,10 +1,4 @@
 {
-  "_lisez_moi": [
-    "À fusionner dans .claude/settings.json de ton dépôt (retire les clés commençant par _).",
-    "Sans cette règle, chaque passage demandera une autorisation pour publier et restera bloqué.",
-    "C'est à TOI de l'écrire : un assistant ne peut pas élargir ses propres permissions, et il refusera. C'est voulu.",
-    "Adapte le chemin si ton dossier n'est pas 'blog'."
-  ],
   "permissions": {
     "allow": [
       "Bash(python3 -I blog/publier-article.py:*)",
