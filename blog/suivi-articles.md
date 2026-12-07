@@ -9,12 +9,12 @@ tableau ne doit être refait, ni sous forme de quasi-doublon.
 | 2026-12-07 | deployer-erp-odoo-afrique-ouest | Déployer un ERP Odoo en Afrique de l'Ouest en 6 étapes | n/a | 16185 | publié |
 | 2026-12-07 | digitaliser-ecole-privee-niger | Digitaliser une école privée au Niger | n/a | 16187 | publié |
 | 2026-12-07 | former-equipes-data-competences | Former ses équipes à la data : compétences prioritaires | n/a | 16189 | publié |
+| 2026-12-07 | protection-donnees-personnelles-niger | Protection des données personnelles au Niger : loi 2022-59 et HAPDP | 18/20 | 16206 | brouillon |
 
 ## Sujets volontairement écartés
 
 ## Sujets repérés pour plus tard
 
-- Protection des données personnelles au Niger : ce que la loi 2017-28 change pour les entreprises — 2026-12-07
 - Microsoft 365 pour une PME africaine : messagerie pro, Teams, sauvegardes — 2026-12-07
 - Excel ou Power BI : quand passer au tableau de bord automatisé — 2026-12-07
 - Paiement mobile et ERP : intégrer Mobile Money dans sa gestion — 2026-12-07
@@ -24,3 +24,5 @@ tableau ne doit être refait, ni sous forme de quasi-doublon.
 - Cybersécurité de base pour une PME : 10 mesures simples — 2026-12-07
 - Open data au Niger : où trouver des données publiques fiables — 2026-12-07
 - Digitaliser la gestion RH : congés, absences et paie — 2026-12-07
+- Déclarer un traitement à la HAPDP : formulaires et étapes pas à pas (à vérifier sur hapdp.ne) — 2026-12-07
+- Sauvegardes et continuité d'activité avec coupures d'électricité — 2026-12-07

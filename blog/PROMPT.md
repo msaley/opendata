@@ -119,7 +119,7 @@ Deux règles qui font la différence sur la durée :
   contrôler sur une source primaire. C'est la première cause de perte de
   crédibilité, et elle est irréversible.
 
-Aucune promesse chiffrée de gain, de ROI ou de délai. Aucune certification ou partenariat éditeur (Microsoft, Odoo, Tableau) n'est revendiqué sans preuve dans faits-produits.md. Les textes de loi (OHADA, loi nigérienne 2017-28 sur les données personnelles, fiscalité) sont cités avec leur référence et renvoient à un professionnel pour l'application à un cas précis.
+Aucune promesse chiffrée de gain, de ROI ou de délai. Aucune certification ou partenariat éditeur (Microsoft, Odoo, Tableau) n'est revendiqué sans preuve dans faits-produits.md. Les textes de loi (OHADA, loi nigérienne n° 2022-59 du 16 décembre 2022 sur les données personnelles, modifiée en 2023 et 2024 (la loi 2017-28 est abrogée), fiscalité) sont cités avec leur référence et renvoient à un professionnel pour l'application à un cas précis.
 
 **Lis `faits-produits.md` avant d'écrire une ligne.** C'est le registre des
 affirmations autorisées, à reprendre telles quelles, et des affirmations
